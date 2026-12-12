@@ -118,3 +118,24 @@ footer {
   padding: 30px 20px;
   font-size: 0.9rem;
 }
+
+/* ===== 8. SEE MORE / SEE LESS TOGGLE ===== */
+.hidden {
+  display: none;            /* hides the extra items */
+}
+
+.toggle-btn {
+  margin-top: 10px;
+  padding: 6px 16px;
+  background-color: var(--navy);
+  color: var(--light);
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background-color: var(--darkest);
+}
